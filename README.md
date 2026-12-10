@@ -6,7 +6,7 @@
 - 🏎️ Working on Racing Systems at Formula 1
 - 🪷 Striving for curiosity, patience, and seeing the best in others. Always a work in progress
 
-### Favourite posts
+### Favourite posts · [jacqui.sh](https://jacqui.sh)
 
 <p>
   <a href="https://jacqui.sh/writing/pigeons"><img src="assets/pigeons.svg" width="32%" alt="An elaborate prank... Pigeons: The Life of a Showbird"></a>
