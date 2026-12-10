@@ -8,22 +8,8 @@
 
 ### Favourite posts
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://jacqui.sh/writing/pigeons"><img src="assets/pigeons.jpg" width="100%" alt="Fanned-out lime green brochures reading Pigeons: The Life of a Showbird"></a>
-      <br>
-      <a href="https://jacqui.sh/writing/pigeons"><strong>An elaborate prank... Pigeons: The Life of a Showbird</strong></a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://jacqui.sh/writing/planes-and-design"><img src="assets/planes.jpg" width="100%" alt="Cockpit display showing an active flight plan"></a>
-      <br>
-      <a href="https://jacqui.sh/writing/planes-and-design"><strong>What planes teach us about graphic design</strong></a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://jacqui.sh/writing/mum"><img src="assets/mum.jpg" width="100%" alt="Mum, in a pink t-shirt, smiling and holding a baby"></a>
-      <br>
-      <a href="https://jacqui.sh/writing/mum"><strong>Mum</strong></a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://jacqui.sh/writing/pigeons"><img src="assets/pigeons.svg" width="32%" alt="An elaborate prank... Pigeons: The Life of a Showbird"></a>
+  <a href="https://jacqui.sh/writing/planes-and-design"><img src="assets/planes.svg" width="32%" alt="What planes teach us about graphic design"></a>
+  <a href="https://jacqui.sh/writing/mum"><img src="assets/mum.svg" width="32%" alt="Mum"></a>
+</p>
